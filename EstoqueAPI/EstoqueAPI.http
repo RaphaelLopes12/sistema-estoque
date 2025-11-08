@@ -1,0 +1,10 @@
+@EstoqueAPI_HostAddress = http://localhost:5274
+
+### Get all products ###
+GET {{EstoqueAPI_HostAddress}}/api/produtos
+
+### Create a new product ###
+POST {{EstoqueAPI_HostAddress}}/api/produtos
+
+
+###
